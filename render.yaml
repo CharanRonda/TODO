@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: taskloom
+    runtime: node
+    region: singapore
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATA_FILE
+        value: /var/data/tasks.json
+    disk:
+      name: taskloom-data
+      mountPath: /var/data
+      sizeGB: 1

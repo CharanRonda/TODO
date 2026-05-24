@@ -1,0 +1,17 @@
+{
+  "name": "Taskloom | To-Do List Tracker",
+  "short_name": "Taskloom",
+  "description": "Organize tasks, track deadlines, and receive helpful reminders.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f0e7",
+  "theme_color": "#19342d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
